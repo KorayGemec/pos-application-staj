@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+    --grid-template-columns-card: repeat(auto-fill, minmax(150px, 1fr));
+}
+
+body {
+  margin: 0;
+  font-family: 'Electrolize', sans-serif;
+  @apply bg-gray-50;
+}
+
+  .ant-btn-primary{
+  background-color: #1677ff;
+}
+
+.menu-link .anticon{
+  display: flex;
+  justify-content: center;
+}
+
+@media (minwidth: 768px){
+  body{
+    overflow: hidden;
+  }
+
+
+  .categories::-webkit-scrollbar{
+  display: none;
+  }
+
+   .products::-webkit-scrollbar {
+    display: none;
+  }
+}

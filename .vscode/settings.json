@@ -1,0 +1,5 @@
+{
+    "python.terminal.useEnvFile": true,
+    "debug.javascript.sourceMaps": false,
+    "js/ts.implicitProjectConfig.checkJs": false
+}

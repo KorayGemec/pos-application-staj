@@ -1,0 +1,42 @@
+/* Mobil (Varsayılan) Görünüm */
+.menu-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.75rem; /* gap-7 */
+  position: fixed;
+  z-index: 50;
+  bottom: 0;
+  left: 0;
+  width: 100vw;
+  background-color: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  padding: 0.25rem 1rem;
+}
+
+.menu-link {
+  display: flex;
+  flex-direction: column;
+  row-gap: 2px;
+  transition: all 0.2s ease-in-out;
+}
+
+.menu-link:hover {
+  color: #40a9ff;
+}
+
+/* Masaüstü (MD: 768px ve üzeri) Görünüm */
+@media (min-width: 768px) {
+  .menu-links {
+    position: static;
+    width: auto;
+    background-color: transparent;
+    border-top: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.menu-link.active{
+  @apply text-[#40a9ff];
+}
